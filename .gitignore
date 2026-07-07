@@ -1,0 +1,4 @@
+# Original full-size photos stay local (OneDrive); the site uses photos/web/
+photos/*
+!photos/web/
+!photos/manifest.js
