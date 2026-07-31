@@ -66,4 +66,9 @@ export const PHOTOS = [
   { src: "photos/web/file_000.jpg", title: "", date: "", place: "" },
   { src: "photos/web/file_017.jpg", title: "", date: "", place: "" },
   { src: "photos/web/file_038.jpg", title: "", date: "", place: "" },
+  { src: "photos/web/2026-07-18-195611f91c429ea090.jpg", title: "", date: "18 July 2026", place: "" },
+  { src: "photos/web/2026-07-18-195651c9cdeab96720.jpg", title: "", date: "18 July 2026", place: "" },
+  { src: "photos/web/2026-07-23-17301273027e4ef026.jpg", title: "", date: "23 July 2026", place: "" },
+  { src: "photos/web/2026-07-28-212957b908a624443e.jpg", title: "", date: "28 July 2026", place: "" },
+  { src: "photos/web/2026-07-28-2230583d9ea695d7d0.jpg", title: "", date: "28 July 2026", place: "" },
 ];
